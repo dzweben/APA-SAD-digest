@@ -376,5 +376,23 @@
     "edition": 21,
     "date": "2026-11-23",
     "beat": "Cross-cultural and cross-national studies"
+  },
+  {
+    "doi": "10.1001/archpsyc.65.10.1176",
+    "title": "Neural response to self- and other referential praise and criticism in generalized social phobia",
+    "authors": "Blair, K., Geraci, M., Devido, J., McCaffrey, D., Chen, G., Vythilingam, M., Ng, P., Hollon, N., Jones, M., Blair, R. J. R., & Pine, D. S.",
+    "year": 2008,
+    "edition": 22,
+    "date": "2026-11-26",
+    "beat": "Neural circuits and mechanisms"
+  },
+  {
+    "doi": "10.1093/scan/nsu128",
+    "title": "Neural correlates of self-focused attention in social anxiety",
+    "authors": "Boehme, S., Miltner, W. H. R., & Straube, T.",
+    "year": 2015,
+    "edition": 22,
+    "date": "2026-11-26",
+    "beat": "Neural circuits and mechanisms"
   }
 ]
