@@ -412,5 +412,23 @@
     "edition": 23,
     "date": "2026-11-30",
     "beat": "Temperament, genetics, heritability, behavioral inhibition"
+  },
+  {
+    "doi": "10.1176/appi.ajp.2007.06091513",
+    "title": "Elevated fear conditioning to socially relevant unconditioned stimuli in social anxiety disorder",
+    "authors": "Lissek, S., Levenson, J., Biggs, A. L., Johnson, L. L., Ameli, R., Pine, D. S., & Grillon, C.",
+    "year": 2008,
+    "edition": 24,
+    "date": "2026-12-03",
+    "beat": "Learning, conditioning, and fear-acquisition mechanisms"
+  },
+  {
+    "doi": "10.1093/scan/nsm005",
+    "title": "Learning fears by observing others: The neural systems of social fear transmission",
+    "authors": "Olsson, A., Nearing, K. I., & Phelps, E. A.",
+    "year": 2007,
+    "edition": 24,
+    "date": "2026-12-03",
+    "beat": "Learning, conditioning, and fear-acquisition mechanisms"
   }
 ]
