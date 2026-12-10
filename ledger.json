@@ -448,5 +448,23 @@
     "edition": 25,
     "date": "2026-12-07",
     "beat": "Developmental trajectories and longitudinal cohorts"
+  },
+  {
+    "doi": "10.1038/s41398-023-02325-5",
+    "title": "The gut microbiome in social anxiety disorder: Evidence of altered composition and function",
+    "authors": "Butler, M. I., Bastiaanssen, T. F. S., Long-Smith, C., Morkl, S., Berding, K., Ritz, N. L., Strain, C., Patangia, D., Patel, S., Stanton, C., O'Mahony, S. M., Cryan, J. F., Clarke, G., & Dinan, T. G.",
+    "year": 2023,
+    "edition": 26,
+    "date": "2026-12-10",
+    "beat": "Frontier neuroscience"
+  },
+  {
+    "doi": "10.1073/pnas.2308706120",
+    "title": "Social anxiety disorder-associated gut microbiota increases social fear",
+    "authors": "Ritz, N. L., Brocka, M., Butler, M. I., Cowan, C. S. M., Barrera-Bugueno, C., Turkington, C. J. R., Draper, L. A., Bastiaanssen, T. F. S., Turpin, V., Morales, L., Campos, D., Gheorghe, C. E., Ratsika, A., Sharma, V., Golubeva, A. V., Aburto, M. R., Shkoporov, A. N., Moloney, G. M., Hill, C., Clarke, G., Slattery, D. A., Dinan, T. G., & Cryan, J. F.",
+    "year": 2024,
+    "edition": 26,
+    "date": "2026-12-10",
+    "beat": "Frontier neuroscience"
   }
 ]
