@@ -466,5 +466,23 @@
     "edition": 26,
     "date": "2026-12-10",
     "beat": "Frontier neuroscience"
+  },
+  {
+    "doi": "10.1093/scan/nsp007",
+    "title": "Neural correlates of social exclusion during adolescence: Understanding the distress of peer rejection",
+    "authors": "Masten, C. L., Eisenberger, N. I., Borofsky, L. A., Pfeifer, J. H., McNealy, K., Mazziotta, J. C., & Dapretto, M.",
+    "year": 2009,
+    "edition": 27,
+    "date": "2026-12-14",
+    "beat": "Child and adolescent social processing"
+  },
+  {
+    "doi": "10.1007/s10802-015-9983-0",
+    "title": "Chronic childhood peer rejection is associated with heightened neural responses to social exclusion during adolescence",
+    "authors": "Will, G.-J., van Lier, P. A. C., Crone, E. A., & Güroğlu, B.",
+    "year": 2016,
+    "edition": 27,
+    "date": "2026-12-14",
+    "beat": "Child and adolescent social processing"
   }
 ]
