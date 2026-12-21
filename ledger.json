@@ -502,5 +502,23 @@
     "edition": 28,
     "date": "2026-12-17",
     "beat": "Foundational and landmark neuroscience"
+  },
+  {
+    "doi": "10.1002/da.22891",
+    "title": "Social anxiety is associated with BNST response to unpredictability",
+    "authors": "Clauss, J. A., Avery, S. N., Benningfield, M. M., & Blackford, J. U.",
+    "year": 2019,
+    "edition": 29,
+    "date": "2026-12-21",
+    "beat": "Neural circuits and mechanisms"
+  },
+  {
+    "doi": "10.1016/j.nicl.2019.101735",
+    "title": "Phasic amygdala and BNST activation during the anticipation of temporally unpredictable social observation in social anxiety disorder patients",
+    "authors": "Figel, B., Brinkmann, L., Buff, C., Heitmann, C. Y., Hofmann, D., Bruchmann, M., Becker, M. P. I., Herrmann, M. J., & Straube, T.",
+    "year": 2019,
+    "edition": 29,
+    "date": "2026-12-21",
+    "beat": "Neural circuits and mechanisms"
   }
 ]
