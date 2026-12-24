@@ -520,5 +520,23 @@
     "edition": 29,
     "date": "2026-12-21",
     "beat": "Neural circuits and mechanisms"
+  },
+  {
+    "doi": "10.1093/scan/nsw119",
+    "title": "Impact of transcranial direct current stimulation on attentional bias for threat: A proof-of-concept study among individuals with social anxiety disorder",
+    "authors": "Heeren, A., Billieux, J., Philippot, P., De Raedt, R., Baeken, C., de Timary, P., Maurage, P., & Vanderhasselt, M.-A.",
+    "year": 2017,
+    "edition": 30,
+    "date": "2026-12-24",
+    "beat": "Neural methods and computational accounts"
+  },
+  {
+    "doi": "10.1186/s12888-025-06866-5",
+    "title": "Efficacy of CBT, intensified tDCS and their combination for reducing clinical symptoms and improving quality of life in social anxiety disorder with comorbid depression: A randomized controlled trial",
+    "authors": "Amiri Sararudi, P. S., Khakpour, M. S., Kazemi, M., Mousavi, S. E., Nitsche, M. A., Salehinejad, M. A., & Dadashi, M.",
+    "year": 2025,
+    "edition": 30,
+    "date": "2026-12-24",
+    "beat": "Neural methods and computational accounts"
   }
 ]
