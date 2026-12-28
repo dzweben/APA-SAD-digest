@@ -538,5 +538,23 @@
     "edition": 30,
     "date": "2026-12-24",
     "beat": "Neural methods and computational accounts"
+  },
+  {
+    "doi": "10.1523/JNEUROSCI.0292-04.2004",
+    "title": "The role of the central nucleus of the amygdala in mediating fear and anxiety in the primate",
+    "authors": "Kalin, N. H., Shelton, S. E., & Davidson, R. J.",
+    "year": 2004,
+    "edition": 31,
+    "date": "2026-12-28",
+    "beat": "Evolutionary and comparative or animal models"
+  },
+  {
+    "doi": "10.1038/npp.2011.329",
+    "title": "Social fear conditioning: A novel and specific animal model to study social anxiety disorder",
+    "authors": "Toth, I., Neumann, I. D., & Slattery, D. A.",
+    "year": 2012,
+    "edition": 31,
+    "date": "2026-12-28",
+    "beat": "Evolutionary and comparative or animal models"
   }
 ]
